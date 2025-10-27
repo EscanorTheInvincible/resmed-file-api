@@ -1,0 +1,31 @@
+[ {
+  "id" : "974475e7-295e-4566-b573-6dee70aa4cb0",
+  "fileName" : "test.txt",
+  "size" : 12,
+  "uploadTimestamp" : 1761565759.892859300
+}, {
+  "id" : "2cb3ae88-bb57-49a1-b5f9-0ff1a3fab066",
+  "fileName" : "test.txt",
+  "size" : 12,
+  "uploadTimestamp" : 1761565684.202620300
+}, {
+  "id" : "03865b65-8a73-4459-ba90-7cfe81b3cd2b",
+  "fileName" : "test.txt",
+  "size" : 12,
+  "uploadTimestamp" : 1761565759.876463000
+}, {
+  "id" : "fe3ad381-f8cf-4562-bc7f-e2fc6261a8a5",
+  "fileName" : "test.txt",
+  "size" : 12,
+  "uploadTimestamp" : 1761565759.856068500
+}, {
+  "id" : "4ad8b10d-7cce-4ba1-89c7-5ba7abbfb1df",
+  "fileName" : "test.txt",
+  "size" : 12,
+  "uploadTimestamp" : 1761565684.231866400
+}, {
+  "id" : "67a25e2e-5f97-4ac9-98df-05ce67388dac",
+  "fileName" : "test.txt",
+  "size" : 12,
+  "uploadTimestamp" : 1761565684.178135500
+} ]
